@@ -1,0 +1,15 @@
+# MongoDB
+pymongo[srv]>=4.6.0
+
+# Embeddings (384 dims, all-MiniLM-L6-v2)
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Configuración
+python-dotenv>=1.0.0
+
+# RAG: cliente HTTP para Ollama (sin dependencia extra de SDK)
+httpx>=0.25.0
+
+# OpenAI (opcional, solo si RAG_LLM_PROVIDER=openai)
+openai>=1.0.0

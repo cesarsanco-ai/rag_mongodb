@@ -1,0 +1,53 @@
+recursos/
+
+# Entorno
+.env
+.venv/
+venv/
+env/
+.python-version
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Modelos descargados (opcional: quitar si quieres versionar caché local)
+.cache/
+models/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cobertura / pruebas
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Logs locales
+*.log

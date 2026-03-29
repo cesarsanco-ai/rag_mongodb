@@ -1,0 +1,34 @@
+{
+  "fields": [
+    {
+      "type": "vector",
+      "path": "embedding",
+      "numDimensions": 384,
+      "similarity": "cosine"
+    },
+    {
+      "type": "filter",
+      "path": "modalidad"
+    },
+    {
+      "type": "filter",
+      "path": "metadata_ia.intencion"
+    },
+    {
+      "type": "filter",
+      "path": "metadata_ia.sentimiento"
+    },
+    {
+      "type": "filter",
+      "path": "enviado_en"
+    },
+    {
+      "type": "filter",
+      "path": "sesion_id"
+    },
+    {
+      "type": "filter",
+      "path": "remitente_id"
+    }
+  ]
+}
